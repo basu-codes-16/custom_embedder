@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Virtual environments
+embedded_venv/
+venv/
+.venv/
+env/
+
+# Trained models (large binary files)
+models/*.bin
+models/*.model
+models/*.npy
+
+
+# Keep directory placeholders
+!models/.gitkeep
+!outputs/.gitkeep
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# macOS
+.DS_Store
+.AppleDouble
+
+# IDE
+.vscode/
+.idea/
+
+# HuggingFace / sentence-transformers cache
+.cache/
+
+# Environment variables
+.env
+.env.*
+
+# Byte-compiled / optimized
+*.egg-info/
+dist/
+build/

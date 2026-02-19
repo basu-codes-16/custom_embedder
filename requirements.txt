@@ -1,0 +1,34 @@
+# Custom Embedder — Python 3.11
+# Install into the project venv:
+#   source embedded_venv/bin/activate
+#   pip install -r requirements.txt
+#
+# After install, run NLTK data download once:
+#   python -c "import nltk; nltk.download('punkt'); nltk.download('punkt_tab')"
+
+# PDF extraction
+pdfminer.six>=20221105
+
+# NLP / tokenization
+nltk>=3.8
+
+# Custom Word2Vec embedder
+gensim>=4.3
+
+# Numerical computing
+numpy>=1.24
+
+# Clustering and evaluation metrics
+scikit-learn>=1.3
+
+# Data persistence (cluster label CSVs)
+pandas>=2.0
+
+# Visualization
+matplotlib>=3.7
+
+# Baseline sentence embeddings
+sentence-transformers>=2.7
+
+# Optional: richer 2-D projection (falls back to PCA if absent)
+# umap-learn>=0.5

@@ -1,0 +1,29 @@
+{
+  "custom_silhouette": 0.13913625478744507,
+  "baseline_silhouette": 0.13016502559185028,
+  "n_documents": 5,
+  "n_clusters": 3,
+  "custom_embedding_dim": 100,
+  "baseline_embedding_dim": 384,
+  "documents": [
+    "20240809133545974_23-980_petbrief.pdf",
+    "22-1165_10n2.pdf",
+    "23-980bsacus_facebookvamalgamatedbank.pdf",
+    "USCOURTS-ilnd-1_04-cv-00397-5.pdf",
+    "comp26286.pdf"
+  ],
+  "custom_cluster_labels": [
+    2,
+    0,
+    2,
+    0,
+    1
+  ],
+  "baseline_cluster_labels": [
+    2,
+    0,
+    2,
+    0,
+    1
+  ]
+}
