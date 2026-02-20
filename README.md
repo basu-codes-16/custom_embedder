@@ -2,7 +2,7 @@
 
 A domain-specific text embedder trained on a corpus of U.S. legal documents (court briefs and opinions). Compares a custom Word2Vec model trained on the domain corpus against a pre-trained sentence-transformer baseline (`all-MiniLM-L6-v2`) using clustering and similarity metrics.
 
-Built as part of the **Virallens AI Engineer Assignment — Q2**.
+Please check SUMMARY.md for a summary of the findings with detailed insights — Q2**.
 
 ---
 
